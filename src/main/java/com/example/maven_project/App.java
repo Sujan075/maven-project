@@ -69,10 +69,21 @@ public class App {
     }
 
     // Calculate recharge amount
+//    public static int calculateRechargeAmount(RechargePlan plan) {
+//        if (plan == null || !isValidRechargeAmount(plan.getAmount())) {
+//            throw new IllegalArgumentException("Invalid recharge plan or amount");
+//        }
+//        return plan.getAmount();
+//    }
+ // Calculate recharge amount
     public static int calculateRechargeAmount(RechargePlan plan) {
+
+        int unusedDebugValue = 999;
+
         if (plan == null || !isValidRechargeAmount(plan.getAmount())) {
             throw new IllegalArgumentException("Invalid recharge plan or amount");
         }
+
         return plan.getAmount();
     }
 
